@@ -1,0 +1,494 @@
+player_id,player,team,minutes,position
+2954,Youri Tielemans,Belgium,156.4,Right Defensive Midfield
+2972,Marcus Thuram,France,270.2,Center Forward
+2988,Memphis Depay,Netherlands,467.9,Center Forward
+3009,Kylian Mbappé,France,582.0,Left Wing
+3026,Adrien Rabiot,France,380.6,Left Center Midfield
+3042,Mikel Merino,Spain,210.1,Left Defensive Midfield
+3043,Christian Eriksen,Denmark,359.6,Left Attacking Midfield
+3053,Leroy Sané,Germany,218.3,Right Wing
+3076,Ayoze Pérez,Spain,19.1,Left Wing
+3077,Jan Vertonghen,Belgium,281.3,Left Center Back
+3089,Kevin De Bruyne,Belgium,379.3,Center Attacking Midfield
+3097,Pascal Groß,Germany,48.7,Right Defensive Midfield
+3153,Ádám Lang,Hungary,45.0,Right Center Back
+3167,Antonio Rüdiger,Germany,502.5,Right Center Back
+3193,Bernardo Silva,Portugal,483.6,Right Wing
+3205,Kyle Walker,England,751.8,Right Back
+3244,John Stones,England,752.5,Right Center Back
+3265,Joselu,Spain,95.1,Center Forward
+3289,Romelu Lukaku,Belgium,374.6,Center Forward
+3306,Nathan Aké,Netherlands,483.3,Left Back
+3308,Kieran Trippier,England,457.1,Left Back
+3311,Daley Blind,Netherlands,3.4,Left Wing
+3325,Marko Arnautović,Austria,293.4,Center Forward
+3378,Iván Balliu,Albania,94.6,Right Back
+3382,Luke Shaw,England,188.0,Left Back
+3468,Jordan Pickford,England,712.7,Goalkeeper
+3477,Álvaro Morata,Spain,456.6,Center Forward
+3493,Emre Can,Germany,113.1,Right Defensive Midfield
+3500,Granit Xhaka,Switzerland,498.3,Left Defensive Midfield
+3533,Xherdan Shaqiri,Switzerland,71.2,Center Attacking Midfield
+3567,Georginio Wijnaldum,Netherlands,88.9,Center Attacking Midfield
+3570,Pierre-Emile Højbjerg,Denmark,367.4,Left Defensive Midfield
+3575,Oleksandr Zinchenko,Ukraine,225.6,Left Back
+3604,Olivier Giroud,France,83.3,Center Forward
+3620,Scott McTominay,Scotland,289.3,Center Attacking Midfield
+3648,Cenk Tosun,Turkey,37.0,Center Forward
+3655,Andrew Robertson,Scotland,275.9,Left Wing Back
+3664,Trent Alexander-Arnold,England,139.1,Right Defensive Midfield
+3669,Virgil van Dijk,Netherlands,573.2,Left Center Back
+3711,Martin Dúbravka,Slovakia,408.8,Goalkeeper
+3761,Mike Maignan,France,599.8,Goalkeeper
+3815,Kasper Schmeichel,Denmark,378.6,Goalkeeper
+3822,Ezri Konsa,England,97.5,Left Center Back
+3831,Dušan Tadić,Serbia,165.3,Right Attacking Midfield
+3834,Ivan Toney,England,48.2,Left Center Forward
+3943,Declan Rice,England,712.7,Left Defensive Midfield
+3959,Andreas Christensen,Denmark,363.2,Left Center Back
+3961,N'Golo Kanté,France,530.4,Right Center Midfield
+4127,David Raya,Spain,94.6,Goalkeeper
+4269,Aleksandar Mitrović,Serbia,250.9,Center Forward
+4286,Callum Styles,Hungary,60.6,Left Defensive Midfield
+4353,Aymeric Laporte,Spain,550.1,Left Center Back
+4354,Phil Foden,England,670.2,Left Wing
+4445,Jules Koundé,France,599.8,Right Back
+4587,Matteo Darmian,Italy,168.2,Left Back
+4626,Jan Bednarek,Poland,284.8,Right Center Back
+4664,Sebastian Szymański,Poland,112.5,Right Center Midfield
+4760,Ollie Watkins,England,73.3,Center Forward
+4813,Andreas Weimann,Austria,5.9,Right Wing
+4870,Tomáš Souček,Czech Republic,287.9,Center Defensive Midfield
+5202,Nacho,Spain,226.4,Left Center Back
+5204,Bruno Fernandes,Portugal,437.0,Center Attacking Midfield
+5206,Rúben Dias,Portugal,483.6,Right Center Back
+5207,Cristiano Ronaldo,Portugal,496.5,Center Forward
+5456,Mateo Kovačić,Croatia,232.9,Left Center Midfield
+5460,Andrej Kramarić,Croatia,244.2,Left Wing
+5463,Luka Modrić,Croatia,242.6,Right Center Midfield
+5469,Marcelo Brozović,Croatia,239.2,Center Defensive Midfield
+5474,Ivan Perišić,Croatia,152.6,Left Back
+5477,Ousmane Dembélé,France,362.1,Right Wing
+5487,Antoine Griezmann,France,413.0,Center Attacking Midfield
+5527,Thomas Delaney,Denmark,93.1,Left Defensive Midfield
+5536,Yussuf Poulsen,Denmark,73.5,Center Forward
+5537,Fabian Schär,Switzerland,497.0,Right Center Back
+5538,Denis Zakaria,Switzerland,2.8,Right Attacking Midfield
+5544,Ricardo Rodríguez,Switzerland,498.3,Left Center Back
+5545,Breel Embolo,Switzerland,367.4,Center Forward
+5548,Steven Zuber,Switzerland,79.3,Left Attacking Midfield
+5549,Manuel Akanji,Switzerland,498.3,Center Back
+5550,Yann Sommer,Switzerland,498.3,Goalkeeper
+5562,Thomas Müller,Germany,66.7,Left Center Forward
+5570,Manuel Neuer,Germany,502.9,Goalkeeper
+5574,Toni Kroos,Germany,489.3,Left Defensive Midfield
+5579,Joshua Kimmich,Germany,502.9,Right Back
+5589,Sergej Milinković-Savić,Serbia,135.1,Left Defensive Midfield
+5591,Filip Kostić,Serbia,41.8,Left Wing Back
+5603,Nikola Milenković,Serbia,285.5,Center Back
+5633,Yannick Carrasco,Belgium,225.7,Right Midfield
+5660,Piotr Zieliński,Poland,259.1,Left Center Midfield
+5667,Kamil Grosicki,Poland,19.0,Left Midfield
+5668,Robert Lewandowski,Poland,130.5,Left Center Forward
+5669,Wojciech Szczęsny,Poland,189.0,Goalkeeper
+5673,Bartosz Bereszyński,Poland,9.3,Right Center Back
+5721,Daniel Carvajal,Spain,537.0,Right Back
+6302,Kasper Dolberg,Denmark,48.8,Center Forward
+6318,Andrija Živković,Serbia,249.8,Right Wing Back
+6319,Luka Jović,Serbia,116.9,Left Center Forward
+6321,Milos Veljkovic,Serbia,285.5,Right Center Back
+6374,Nélson Semedo,Portugal,112.4,Right Back
+6378,Jan Oblak,Slovenia,405.9,Goalkeeper
+6655,Fabián Ruiz,Spain,607.7,Left Defensive Midfield
+6685,Mikel Oyarzabal,Spain,229.0,Center Forward
+6687,Saša Lukić,Serbia,211.0,Left Defensive Midfield
+6704,Theo Hernández,France,599.8,Left Back
+6748,Ferrán Torres,Spain,172.6,Right Wing
+6765,Rodri,Spain,563.8,Right Defensive Midfield
+6798,Stanislav Lobotka,Slovakia,408.8,Center Defensive Midfield
+6821,Jesús Navas,Spain,164.6,Right Back
+6941,Jasmin Kurtič,Slovenia,0.6,Left Center Forward
+6963,Lorenzo Pellegrini,Italy,220.4,Left Wing
+6979,Stephan El Shaarawy,Italy,45.0,Left Wing
+6983,Remo Freuler,Switzerland,520.2,Right Defensive Midfield
+6989,Timothy Castagne,Belgium,373.7,Right Back
+6990,Milan Škriniar,Slovakia,408.8,Left Center Back
+6993,Bryan Cristante,Italy,144.2,Center Defensive Midfield
+7004,Gianluca Mancini,Italy,92.0,Right Center Back
+7005,João Cancelo,Portugal,404.5,Right Back
+7024,Jorginho,Italy,221.3,Center Defensive Midfield
+7031,Elseid Hysaj,Albania,193.5,Right Back
+7036,Gianluigi Donnarumma,Italy,382.7,Goalkeeper
+7039,Hakan Çalhanoğlu,Turkey,368.5,Left Defensive Midfield
+7044,Patrik Schick,Czech Republic,127.5,Center Forward
+7087,Saba Lobjanidze,Georgia,14.5,Right Wing
+7097,Christian Nørgaard,Denmark,49.4,Right Defensive Midfield
+7108,Berat Djimsiti,Albania,288.1,Left Center Back
+7139,Josip Iličić,Slovenia,35.2,Left Center Forward
+7156,Federico Chiesa,Italy,273.6,Right Wing
+7162,Ádám Nagy,Hungary,170.8,Right Defensive Midfield
+7480,Alessandro Bastoni,Italy,382.3,Right Center Back
+7531,Qazim Laçi,Albania,168.8,Right Center Midfield
+7655,Lasha Dvali,Georgia,380.2,Left Center Back
+7663,Adam Buksa,Poland,154.3,Left Center Forward
+7693,Bruno Petković,Croatia,92.0,Center Forward
+7787,Stefan de Vrij,Netherlands,573.2,Right Center Back
+7789,Thomas Strakosha,Albania,288.1,Goalkeeper
+7796,Silvan Widmer,Switzerland,305.4,Right Wing Back
+7801,Antonín Barák,Czech Republic,126.3,Center Attacking Midfield
+7829,Wout Weghorst,Netherlands,169.9,Center Forward
+7839,Guram Kashia,Georgia,380.2,Center Back
+7975,Lukáš Haraslín,Slovakia,266.0,Left Wing
+7979,Przemysław Frankowski,Poland,284.8,Right Wing Back
+7982,Taras Wiktorowicz Romanczuk,Poland,54.6,Center Defensive Midfield
+7993,Filip Mladenović,Serbia,118.1,Left Wing Back
+8068,Maximilian Wöber,Austria,186.8,Left Center Back
+8116,Václav Černý,Czech Republic,54.4,Right Attacking Midfield
+8125,Denzel Dumfries,Netherlands,473.4,Right Back
+8181,Nicolò Barella,Italy,349.8,Left Center Midfield
+8211,Benjamin Henrichs,Germany,15.8,Left Wing Back
+8217,Kingsley Coman,France,20.8,Right Midfield
+8221,Jonathan Tah,Germany,327.1,Left Center Back
+8240,Koen Casteels,Belgium,379.3,Goalkeeper
+8247,Joachim Andersen,Denmark,378.6,Right Center Back
+8259,Steven Bergwijn,Netherlands,90.0,Right Wing
+8289,Bartosz Salamon,Poland,85.6,Center Back
+8291,Arlind Afrim Ajeti,Albania,288.1,Right Center Back
+8309,Michael Gregoritsch,Austria,142.0,Center Forward
+8422,Ľubomír Tupta,Slovakia,12.8,Left Wing
+8506,Konrad Laimer,Austria,282.9,Left Defensive Midfield
+8509,Willi Orban,Hungary,291.7,Center Back
+8518,Marcel Sabitzer,Austria,385.4,Left Wing
+8519,Dayotchanculle Upamecano,France,599.8,Right Center Back
+8524,Péter Gulácsi,Hungary,291.7,Goalkeeper
+8538,Waldemar Anton,Germany,45.0,Right Center Forward
+8546,Niclas Füllkrug,Germany,186.9,Center Forward
+8621,Morten Hjulmand,Denmark,247.2,Right Defensive Midfield
+8654,Ante Budimir,Croatia,139.0,Center Forward
+8660,George Puscas,Romania,47.2,Center Forward
+8669,Mijat Gaćinović,Serbia,51.4,Left Wing Back
+8773,Marin Pongracic,Croatia,194.2,Left Center Back
+8778,Gernot Trauner,Austria,98.9,Right Center Back
+8784,Romano Schmid,Austria,158.7,Right Wing
+8792,Mattia Zaccagni,Italy,98.4,Left Wing
+8815,Jannik Vestergaard,Denmark,378.6,Center Back
+8830,Andriy Yarmolenko,Ukraine,111.8,Right Midfield
+8836,Karol Świderski,Poland,104.1,Right Center Forward
+8854,Wout Faes,Belgium,379.3,Right Center Back
+8931,Philipp Lienhart,Austria,219.5,Left Center Back
+8950,Orel Mangala,Belgium,142.8,Left Defensive Midfield
+8961,Jacob Bruun Larsen,Denmark,15.1,Right Wing
+8966,Kai Havertz,Germany,399.3,Center Forward
+8967,Ondrej Duda,Slovakia,325.6,Left Center Midfield
+9000,Eberechi Eze,England,115.5,Left Wing Back
+9085,Salih Özcan,Turkey,166.5,Right Defensive Midfield
+9195,Robert Andrich,Germany,325.8,Right Defensive Midfield
+9466,Che Adams,Scotland,210.6,Center Forward
+9478,Kenneth McLean,Scotland,61.0,Left Center Midfield
+9481,Grant Campbell Hanley,Scotland,243.9,Center Back
+9640,Jarrod Bowen,England,43.9,Right Wing
+9722,Peter Pekarík,Slovakia,421.2,Right Back
+9731,Patrick Pentz,Austria,385.4,Goalkeeper
+9893,Klaus Gjasula,Albania,26.6,Right Defensive Midfield
+9927,Rúben Neves,Portugal,132.6,Left Defensive Midfield
+9929,Diogo Jota,Portugal,108.5,Left Wing
+9974,John McGinn,Scotland,232.0,Left Center Forward
+10002,Scott McKenna,Scotland,152.1,Left Center Back
+10285,Stuart Armstrong,Scotland,25.8,Left Center Midfield
+10287,İlkay Gündoğan,Germany,391.6,Center Attacking Midfield
+10336,Álex Grimaldo,Spain,121.9,Left Back
+10349,Zeki Celik,Turkey,122.4,Right Back
+10481,Aurélien Tchouaméni,France,485.5,Center Defensive Midfield
+10534,Callum McGregor,Scotland,261.4,Left Defensive Midfield
+10540,Kieran Tierney,Scotland,137.2,Left Center Back
+10826,Mert Müldür,Turkey,358.4,Right Wing Back
+10915,Denis Alibec,Romania,37.2,Center Forward
+10916,Nicolae Stanciu,Romania,362.2,Left Center Midfield
+10919,Juraj Kucka,Slovakia,368.4,Right Center Midfield
+10955,Harry Kane,England,709.8,Center Forward
+10992,Gianluca Scamacca,Italy,262.0,Center Forward
+11000,Taras Stepanenko,Ukraine,86.4,Left Defensive Midfield
+11116,Jack Hendry,Scotland,289.3,Right Center Back
+11268,Attila Fiola,Hungary,190.2,Right Center Back
+11335,Otar Kiteishvili,Georgia,134.8,Center Defensive Midfield
+11383,László Bénes,Slovakia,76.1,Left Center Midfield
+11396,Florian Grillitsch,Austria,198.2,Left Defensive Midfield
+11416,Jon Gorenc-Stankovic,Slovenia,109.8,Left Defensive Midfield
+11457,Vincent Sierro,Switzerland,51.2,Right Defensive Midfield
+11508,Łukasz Skorupski,Poland,95.8,Goalkeeper
+11514,Giovanni Di Lorenzo,Italy,382.3,Right Back
+11603,Mario Pašalić,Croatia,128.7,Center Defensive Midfield
+11748,Unai Simón,Spain,600.5,Goalkeeper
+11820,Kevin Danso,Austria,229.9,Right Center Back
+11821,Stefan Posch,Austria,385.4,Right Back
+11990,Youssouf Fofana,France,54.5,Left Center Midfield
+12034,David Raum,Germany,169.8,Left Back
+12041,João Félix,Portugal,109.6,Left Attacking Midfield
+12169,João Palhinha,Portugal,354.4,Left Defensive Midfield
+12255,Federico Dimarco,Italy,235.0,Left Back
+12293,Kaan Ayhan,Turkey,372.5,Right Center Back
+12306,Dodi Lukebakio,Belgium,75.9,Right Wing
+12326,Renato Steffen,Switzerland,0.7,Left Wing Back
+12407,Maximilian Mittelstädt,Germany,317.4,Left Back
+12493,Krzysztof Piątek,Poland,59.0,Right Center Forward
+12510,Ryan Christie,Scotland,104.2,Center Forward
+12555,Okay Yokuşlu,Turkey,71.9,Center Defensive Midfield
+12625,Borna Sosa,Croatia,14.9,Left Back
+12921,Barnabás Varga,Hungary,257.2,Center Forward
+13315,Philipp Mwene,Austria,195.1,Left Back
+13621,Danilo Pereira,Portugal,94.2,Center Back
+15503,Jerdy Schouten,Netherlands,523.9,Right Defensive Midfield
+15546,Matúš Bero,Slovakia,43.1,Right Wing
+15582,Donyell Malen,Netherlands,198.3,Right Wing
+15731,Predrag Rajković,Serbia,285.5,Goalkeeper
+15859,Bartosz Slisz,Poland,115.4,Center Defensive Midfield
+15896,Timi Elšnik,Slovenia,411.4,Left Defensive Midfield
+16005,Saba Kverkvelia,Georgia,184.0,Right Center Back
+16016,Michel Aebischer,Switzerland,551.5,Left Wing Back
+16028,Diogo Dalot,Portugal,157.1,Right Wing Back
+16047,Jaka Bijol,Slovenia,405.9,Left Center Back
+16275,Loïs Openda,Belgium,82.3,Left Center Forward
+16298,Denis Vavro,Slovakia,408.2,Right Center Back
+16344,Răzvan Marin,Romania,367.9,Right Center Midfield
+16469,Tomáš Holeš,Czech Republic,285.6,Right Center Back
+16489,Nemanja Gudelj,Serbia,90.0,Left Defensive Midfield
+16502,László Kleinheisler,Hungary,60.4,Right Defensive Midfield
+16509,Viktor Tsygankov,Ukraine,62.5,Right Wing
+16510,Benjamin Verbič,Slovenia,83.6,Left Midfield
+16514,Sergiy Sydorchuk,Ukraine,10.6,Center Defensive Midfield
+16528,Petar Stojanović,Slovenia,322.4,Right Midfield
+16531,Dominik Livaković,Croatia,292.2,Goalkeeper
+16532,Daniel Olmo,Spain,471.6,Center Attacking Midfield
+16554,Joakim Maehle,Denmark,301.5,Left Wing Back
+16557,Ruslan Malinovskiy,Ukraine,47.0,Right Center Midfield
+16559,Leandro Trossard,Belgium,174.0,Right Wing
+16570,Vladimír Coufal,Czech Republic,287.5,Right Wing Back
+16879,Dávid Hancko,Slovakia,377.2,Left Back
+16931,Lewis Morgan,Scotland,13.3,Right Center Forward
+17042,Andreas Skov Olsen,Denmark,130.0,Right Attacking Midfield
+17592,William Saliba,France,599.8,Left Center Back
+17620,Marc Cucurella,Spain,573.2,Left Back
+18015,Dušan Vlahović,Serbia,185.3,Left Attacking Midfield
+18360,Rafael Leão,Portugal,334.6,Left Midfield
+18617,Mykola Matvienko,Ukraine,283.4,Left Center Back
+18723,Yunus Akgün,Turkey,69.0,Right Wing
+18797,Ryan Porteous,Scotland,89.8,Center Attacking Midfield
+19316,Roland Sallai,Hungary,284.1,Left Attacking Midfield
+20016,Pepe,Portugal,470.5,Left Center Back
+20043,Norbert Gyömbér,Slovakia,31.9,Center Back
+20750,Cody Gakpo,Netherlands,547.4,Left Wing
+20827,Vitalii Mykolenko,Ukraine,56.1,Left Wing Back
+20841,Jakub Piotrowski,Poland,62.8,Left Center Midfield
+21209,Dominik Szoboszlai,Hungary,291.7,Right Attacking Midfield
+21226,Tomáš Chorý,Czech Republic,45.4,Center Forward
+21261,Jonas Wind,Denmark,199.5,Right Center Forward
+21294,Mykola Shaparenko,Ukraine,223.2,Right Defensive Midfield
+21390,Andriy Lunin,Ukraine,94.1,Goalkeeper
+21582,Tijjani Reijnders,Netherlands,517.4,Left Defensive Midfield
+21633,Joey Veerman,Netherlands,229.1,Left Defensive Midfield
+21880,Brian Brobbey,Netherlands,2.5,Right Wing
+22084,Bukayo Saka,England,718.7,Right Wing
+22097,Randal Kolo,France,218.6,Center Forward
+22128,Robin Le Normand,Spain,461.7,Right Center Back
+22212,Orkun Kökçü,Turkey,235.9,Center Attacking Midfield
+22242,Georgiy Tsitaishvili,Georgia,196.4,Left Wing Back
+22308,Anthony Ralston,Scotland,270.0,Right Wing Back
+22352,Lutsharel Geertruida,Netherlands,120.2,Right Back
+22379,Angus Gunn,Scotland,289.3,Goalkeeper
+23256,Pedro Neto,Portugal,129.9,Left Wing Back
+23454,Petr Ševčík,Czech Republic,30.7,Right Attacking Midfield
+23558,Merih Demiral,Turkey,232.1,Center Back
+23614,Chris Führich,Germany,21.9,Left Wing
+23646,Giorgi Chakvetadze,Georgia,249.8,Right Center Midfield
+23649,Roman Yaremchuk,Ukraine,130.4,Left Center Forward
+23650,Jérémy Doku,Belgium,324.5,Left Wing
+23987,Rey Manaj,Albania,162.1,Center Forward
+24109,Žan Celar,Slovenia,75.0,Right Center Forward
+24118,Nico Schlotterbeck,Germany,129.4,Left Center Back
+24284,Giorgi Kvilitaia,Georgia,7.7,Center Forward
+24438,Ylber Ramadani,Albania,274.2,Right Defensive Midfield
+24443,Mikkel Damsgaard,Denmark,36.8,Left Wing
+24547,Alexander Bah,Denmark,288.4,Right Wing Back
+24778,Eduardo Camavinga,France,188.6,Left Center Midfield
+24861,Andrei Ratiu,Romania,371.5,Right Back
+24921,Martín Zubimendi,Spain,156.4,Right Defensive Midfield
+24977,Christoph Baumgartner,Austria,307.7,Center Attacking Midfield
+25036,Otar Kakabadze,Georgia,380.0,Right Wing Back
+25048,Giacomo Raspadori,Italy,89.5,Right Center Forward
+25079,Artem Dovbyk,Ukraine,254.2,Center Forward
+27719,Strahinja Pavlović,Serbia,285.5,Left Center Back
+27826,Ondřej Lingr,Czech Republic,98.8,Left Attacking Midfield
+28032,Ivan Schranz,Slovakia,335.0,Right Wing
+28034,Lukáš Provod,Czech Republic,233.7,Left Defensive Midfield
+28040,Jindřich Staněk,Czech Republic,244.7,Goalkeeper
+28075,Veljko Birmančević,Serbia,35.8,Right Wing Back
+28104,Anthony Gordon,England,5.1,Left Wing
+28211,Erik Janža,Slovenia,280.2,Left Back
+28227,Pavel Šulc,Czech Republic,78.9,Left Center Midfield
+28239,Adam Hložek,Czech Republic,109.4,Left Attacking Midfield
+28242,Florin Nita,Romania,376.7,Goalkeeper
+28272,Ladislav Krejčí,Czech Republic,287.9,Left Center Back
+28368,Luka Ivanušec,Croatia,29.1,Left Center Midfield
+28453,Michał Skóraś,Poland,28.3,Right Wing Back
+28565,Ianis Hagi,Romania,194.8,Left Midfield
+28914,Lovro Majer,Croatia,159.1,Right Wing
+29163,Josip Juranović,Croatia,108.0,Right Back
+29227,Leonidas Stergiou,Switzerland,59.1,Right Wing Back
+29399,Conor Gallagher,England,129.5,Right Defensive Midfield
+29480,Jakub Moder,Poland,194.8,Center Defensive Midfield
+29484,Jan Kuchta,Czech Republic,102.8,Left Center Forward
+29531,Taulant Seferi,Albania,102.8,Left Wing
+29989,Yusuf Yazıcı,Turkey,69.6,Center Forward
+30059,Oleksandr Svatok,Ukraine,80.0,Center Back
+30179,Ivan Ilić,Serbia,212.4,Right Defensive Midfield
+30310,Mert Günok,Turkey,386.5,Goalkeeper
+30311,İrfan Can Kahveci,Turkey,12.7,Left Center Midfield
+30401,Ruben Vargas,Switzerland,310.4,Left Attacking Midfield
+30438,Ferdi Kadioglu,Turkey,481.6,Left Back
+30442,Altay Bayındır,Turkey,95.1,Goalkeeper
+30486,Pedri,Spain,188.7,Center Attacking Midfield
+30714,Jude Bellingham,England,769.2,Center Attacking Midfield
+30739,Paweł Dawidowicz,Poland,189.8,Center Back
+30839,Vasile Mogos,Romania,33.5,Left Back
+30913,Marius Marin,Romania,307.2,Center Defensive Midfield
+30926,Davide Frattesi,Italy,200.6,Right Center Midfield
+30940,Jure Balkovec,Slovenia,125.0,Left Back
+31067,Billy Gilmour,Scotland,188.6,Right Defensive Midfield
+31089,Jan Mlakar,Slovenia,295.7,Left Midfield
+31093,Mateo Retegui,Italy,174.0,Right Center Forward
+31193,Denis Dragus,Romania,292.4,Center Forward
+31866,Andraž Šporar,Slovenia,349.4,Right Center Forward
+31887,Endre Botka,Hungary,101.6,Right Center Back
+31892,Oleksandr Zubkov,Ukraine,29.0,Right Midfield
+31908,Andrei Burcă Andonie,Romania,376.7,Left Center Back
+31968,Adam Gnezda Čerin,Slovenia,405.9,Right Defensive Midfield
+32030,Nedim Bajrami,Albania,254.0,Center Attacking Midfield
+32547,Micky van de Ven,Netherlands,89.9,Left Back
+32688,Charles De Ketelaere,Belgium,5.6,Right Center Forward
+32712,Jeremie Frimpong,Netherlands,96.7,Right Wing
+32975,Diogo Costa,Portugal,525.6,Goalkeeper
+32985,Mojmír Chytil,Czech Republic,117.5,Center Forward
+33018,Joško Gvardiol,Croatia,292.2,Left Back
+33234,Georges Mikautadze,Georgia,357.8,Right Center Forward
+33281,Joshua Zirkzee,Netherlands,11.8,Center Attacking Midfield
+33297,Patrick Wimmer,Austria,151.3,Left Wing
+33680,Kacper Urbanski,Poland,157.5,Right Center Forward
+34526,Marc Guehi,England,591.2,Left Center Back
+34599,Florinel Coman,Romania,119.6,Left Midfield
+34600,Nicusor Bancu,Romania,282.3,Left Back
+34602,Adrián Rus,Romania,27.9,Center Defensive Midfield
+34639,Vitinha,Portugal,406.2,Right Defensive Midfield
+34904,Róbert Boženík,Slovakia,166.0,Center Forward
+35242,Maximilian Beier,Germany,28.8,Left Wing
+35441,David Doudera,Czech Republic,95.0,Left Wing Back
+35653,Tomáš Suslov,Slovakia,142.2,Left Wing
+36885,Armando Broja,Albania,112.0,Center Forward
+36911,Maksym Taloverov,Ukraine,4.2,Left Center Midfield
+37148,Josip Šutalo,Croatia,291.8,Right Center Back
+37274,Bart Verbruggen,Netherlands,573.2,Goalkeeper
+37330,Anatoliy Trubin,Ukraine,189.3,Goalkeeper
+38169,Lawrence Shankland,Scotland,42.7,Center Forward
+38229,Kvara,Georgia,350.7,Left Center Forward
+38759,Benjamin Šeško,Slovenia,365.3,Left Center Forward
+38803,Gonçalo Ramos,Portugal,29.2,Center Forward
+38909,Nicolò Fagioli,Italy,104.0,Center Defensive Midfield
+38975,Georgiy Sudakov,Ukraine,271.6,Center Attacking Midfield
+39136,Ilya Zabarnyi,Ukraine,283.4,Right Center Back
+39143,Matěj Jurásek,Czech Republic,57.8,Left Wing Back
+39167,Xavi Simons,Netherlands,470.5,Center Attacking Midfield
+39420,Bradley Barcola,France,109.9,Left Wing
+39460,Nicolas Seiwald,Austria,385.4,Right Defensive Midfield
+39461,Cole Palmer,England,162.6,Right Wing
+39483,Mykhailo Mudryk,Ukraine,178.2,Left Midfield
+39490,Luka Sučić,Croatia,152.9,Right Wing
+39545,Alexander Prass,Austria,190.2,Left Back
+39565,Jamal Musiala,Germany,426.1,Left Wing
+39615,Radu Dragusin,Romania,376.7,Right Center Back
+39624,Francisco Conceição,Portugal,191.8,Right Attacking Midfield
+40141,Vladyslav Vanat,Ukraine,24.5,Right Center Forward
+40724,Florian Wirtz,Germany,291.6,Left Wing
+40735,Lazar Samardžić,Serbia,60.2,Right Wing
+40874,Matheus Nunes,Portugal,21.8,Right Defensive Midfield
+40920,Márton Dárdai,Hungary,185.1,Left Center Back
+41092,Nuno Mendes,Portugal,425.7,Left Back
+41115,Álex Baena,Spain,36.4,Center Attacking Midfield
+41186,Jasir Asani,Albania,211.7,Right Wing
+41202,Giorgi Kochorashvili,Georgia,379.9,Left Center Midfield
+41542,Dani Vivian,Spain,133.3,Right Center Back
+41768,Riccardo Calafiori,Italy,290.7,Left Center Back
+42106,Gonçalo Inácio,Portugal,126.4,Left Center Back
+42822,András Schäfer,Hungary,291.7,Left Defensive Midfield
+43913,Arthur Theate,Belgium,263.2,Left Back
+43976,David Strelec,Slovakia,194.9,Center Forward
+44166,Jakub Piotr Kiwior,Poland,284.8,Left Center Back
+44167,Dávid Ďuriš,Slovakia,35.2,Right Wing
+44183,Zurab Davitashvili,Georgia,129.8,Right Wing
+45023,Bogdan Racovițan,Romania,64.4,Left Center Back
+45125,Alexandru Cicâldău,Romania,23.1,Left Center Midfield
+45190,Dan Ndoye,Switzerland,409.4,Right Wing Back
+45785,Yukhym Konoplya,Ukraine,71.2,Right Back
+45863,Oleksandr Tymchyk,Ukraine,211.8,Right Back
+46046,Matěj Kovář,Czech Republic,43.2,Goalkeeper
+46376,Attila Szalai,Hungary,106.6,Left Center Back
+46789,Bendegúz Bolla,Hungary,212.4,Right Wing Back
+46802,Nika Kvekveskiri,Georgia,14.8,Center Defensive Midfield
+48178,Luka Lochoshvili,Georgia,183.6,Left Wing Back
+48335,Mohamed Amdouni,Switzerland,71.2,Right Attacking Midfield
+48347,Amadou Onana,Belgium,379.3,Right Defensive Midfield
+48383,Abdülkerim Bardakcı,Turkey,384.0,Left Center Back
+49007,Kwadwo Duah,Switzerland,111.6,Center Forward
+49097,Mario Mitaj,Albania,288.1,Left Back
+49337,Josip Stanišić,Croatia,194.2,Right Back
+49445,Michael Folorunsho,Italy,3.9,Left Wing
+49689,Kerem Aktürkoglu,Turkey,129.7,Left Wing
+50329,Dániel Gazdag,Hungary,6.7,Left Center Forward
+50436,Fabian Rieder,Switzerland,230.2,Right Attacking Midfield
+50502,Nicola Zalewski,Poland,256.5,Left Wing Back
+50729,Andrea Cambiaso,Italy,88.1,Right Center Midfield
+51672,Rasmus Höjlund,Denmark,287.5,Center Forward
+52089,Srđan Mijailović,Serbia,73.0,Right Wing Back
+52218,Johan Bakayoko,Belgium,59.1,Right Wing
+54140,Mirlind Daku,Albania,13.9,Center Forward
+56905,Dennis Man,Romania,278.3,Right Midfield
+57303,Kristjan Asllani,Albania,288.1,Left Defensive Midfield
+60343,Victor Kristiansen,Denmark,167.2,Left Wing Back
+63505,Martin Baturina,Croatia,14.4,Left Wing
+68574,Nico Williams,Spain,503.5,Left Wing
+72512,Valentin Mihai Mihăilă,Romania,121.3,Left Midfield
+73886,Zsolt Nagy,Hungary,34.2,Left Wing Back
+78241,İsmail Yüksek,Turkey,157.2,Right Defensive Midfield
+81330,Robin Hranáč,Czech Republic,287.9,Center Back
+85063,Adam Obert,Slovakia,32.8,Left Back
+89635,Milos Kerkez,Hungary,238.7,Left Wing Back
+92611,Ernest Muçi,Albania,23.1,Right Wing
+99174,Kobbie Mainoo,England,380.3,Right Defensive Midfield
+101806,David Brekalo,Slovenia,6.6,Left Center Back
+101821,Darius Dumitru Olaru,Romania,33.8,Right Center Midfield
+102371,Giorgi Mamardashvili,Georgia,380.2,Goalkeeper
+102372,Budu Zivzivadze,Georgia,27.2,Right Center Forward
+114832,Zeno Debast,Belgium,116.2,Left Center Back
+116587,Arda Güler,Turkey,353.2,Center Forward
+130984,Deian Cristian Sorescu,Romania,41.6,Left Midfield
+131243,Deniz Undav,Germany,10.0,Center Attacking Midfield
+133305,Samet Akaydin,Turkey,350.8,Right Center Back
+133698,Arbër Hoxha,Albania,66.5,Left Wing
+134209,Barış Alper Yılmaz,Turkey,481.6,Right Wing
+134272,David Jurásek,Czech Republic,161.0,Left Wing Back
+135844,Sandro Altunashvili,Georgia,61.6,Right Center Midfield
+137487,Žan Karničnik,Slovenia,405.9,Right Back
+142800,Medon Berisha,Albania,24.9,Center Attacking Midfield
+143854,António Silva,Portugal,78.0,Right Center Back
+143859,João Neves,Portugal,81.9,Right Defensive Midfield
+143864,Fermín López,Spain,33.4,Center Attacking Midfield
+144127,Volodymyr Brazhko,Ukraine,186.4,Left Defensive Midfield
+149576,Semih Kılıçsoy,Turkey,7.8,Center Attacking Midfield
+151813,Kenan Yildiz,Turkey,351.9,Left Wing
+152512,Leopold Querfeld,Austria,35.4,Right Center Back
+163610,Leo Sauer,Slovakia,9.6,Left Wing
+205932,Vanja Drkušić,Slovenia,405.9,Right Center Back
+264017,Anzor Mekvabishvili,Georgia,197.6,Right Defensive Midfield
+264277,Martin Ádám,Hungary,64.4,Center Forward
+290289,Žan Vipotnik,Slovenia,20.9,Left Center Forward
+316046,Lamine Yamal,Spain,517.2,Right Wing
+389882,Kevin Csoboth,Hungary,22.2,Right Wing Back
+398886,Giorgi Gvelesiani,Georgia,168.7,Right Center Back
