@@ -26,7 +26,22 @@ subject-matter reference, but its R implementation is not a prerequisite.
 The numbering follows the intended teaching sequence. Missing numbers are
 planned labs, not missing files caused by installation.
 
-## Setup
+## Run in GitHub Codespaces
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/iedaejin/sports-analytics-labs?quickstart=1)
+
+1. Click the badge (or **Code → Codespaces → Create codespace on main**).
+2. Wait for the container to build; `requirements.txt` installs automatically
+   (first launch takes a few minutes).
+3. Open any notebook in `labs/` and pick the **Python 3.12** kernel when asked.
+
+Prefer JupyterLab? In the Codespace terminal run
+`jupyter lab --no-browser --port 8888` and open the forwarded port.
+
+Codespaces stop after 30 minutes of inactivity; your files are kept until the
+codespace is deleted. Push your work (or download it) before deleting it.
+
+## Local setup
 
 From this directory, create an isolated environment and install the lab
 dependencies:
