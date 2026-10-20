@@ -5,21 +5,44 @@
     "cpus": 2,
     "memory": "8gb"
   },
-  "postCreateCommand": "pip install --user -r requirements.txt",
+  "postCreateCommand": "pip install --user -r requirements.txt && python3 interactive/check_exercises.py && quarto render interactive",
   "customizations": {
     "codespaces": {
-      "openFiles": ["README.md"]
+      "openFiles": [
+        "README.md",
+        "interactive/index.qmd"
+      ]
     },
     "vscode": {
-      "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "quarto.quarto"
+      ],
       "settings": {
         "python.defaultInterpreterPath": "/usr/local/bin/python",
         "jupyter.notebookFileRoot": "${fileDirname}"
       }
     }
   },
-  "forwardPorts": [8888],
+  "forwardPorts": [
+    8888,
+    4200
+  ],
   "portsAttributes": {
-    "8888": { "label": "JupyterLab" }
-  }
+    "8888": {
+      "label": "JupyterLab"
+    },
+    "4200": {
+      "label": "Sports Analytics tutorial",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "features": {
+    "ghcr.io/rocker-org/devcontainer-features/quarto-cli:1": {
+      "version": "1.10.18"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start-tutorial.sh"
 }

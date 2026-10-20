@@ -41,6 +41,43 @@ Prefer JupyterLab? In the Codespace terminal run
 Codespaces stop after 30 minutes of inactivity; your files are kept until the
 codespace is deleted. Push your work (or download it) before deleting it.
 
+## Interactive Python tutorial (Quarto Live)
+
+[Open the tutorial in Codespaces](https://codespaces.new/iedaejin/sports-analytics-labs?quickstart=1)
+
+This is a private repository: students need repository access and a GitHub
+account. When creating a Codespace, choose **main** and wait for the environment
+to build. Quarto installs automatically, and the tutorial starts on port **4200**.
+Open **Sports Analytics tutorial** from the **Ports** tab if it does not open in
+a browser automatically. Existing Codespaces need **Codespaces: Rebuild Container**
+once to install the updated tools and startup configuration.
+
+The tutorial contains three Moneyball/forecasting Python exercises with hints,
+worked solutions and immediate feedback. Replace the blanks in the browser's
+code editor and click **Run Code**. The examples are hypothetical teaching data.
+No Python or Quarto installation is needed on the student's computer. The first
+browser Python runtime download requires internet access.
+
+This is formative practice: browser answers are not collected or saved as grades.
+Copy answers you want to keep into a Python file and download or commit it.
+Stop the Codespace when finished; usage counts against the account or organisation
+paying for it.
+
+If the preview stops, run this in the Codespace terminal:
+
+```bash
+quarto preview interactive --host 0.0.0.0 --port 4200 --no-browser
+```
+
+To edit the tutorial, open `interactive/index.qmd`. To check and build it:
+
+```bash
+python3 interactive/check_exercises.py
+quarto render interactive
+```
+
+Jupyter remains available on port 8888 for the full lab notebooks.
+
 ## Local setup
 
 From this directory, create an isolated environment and install the lab

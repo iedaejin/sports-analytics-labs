@@ -1,0 +1,217 @@
+---
+title: "Moneyball: from scoring to a decision"
+subtitle: "Sports Analytics · MBDS · Interactive pilot"
+description: "Three Python exercises with hints, solutions and immediate feedback."
+---
+
+::: {.callout-note}
+## Your task · 15–20 minutes
+
+You are an analyst advising a club before its next season. Use a simple scoring
+model, interpret its uncertainty, and keep future results out of your forecast.
+Each exercise starts fresh: replace the blanks, then click **Run Code**.
+Hints and solutions are available for practice.
+
+Python runs in your browser. The initial runtime download needs an internet
+connection; these exercises use only Python's standard library and embedded,
+**hypothetical teaching data**. No sports API, account or Python installation
+is needed. This pilot does not collect grades or save your progress; copy your
+work before leaving the page.
+:::
+
+## 1. Turn scoring into a probability
+
+The Pythagorean expectation relates runs scored, $RS$, and runs allowed, $RA$,
+to an estimated winning proportion:
+
+$$\widehat{W\%}=\frac{RS^\gamma}{RS^\gamma+RA^\gamma}.$$
+
+For this exercise use $\gamma=2$. Our hypothetical club scored 700 runs and
+allowed 650. Return its expected winning proportion as a number between 0 and
+1. Python uses `**` for exponentiation.
+
+```{pyodide}
+#| exercise: pythagorean
+#| setup: true
+runs_scored = 700
+runs_allowed = 650
+gamma = 2
+```
+
+```{pyodide}
+#| exercise: pythagorean
+expected_win_pct = ______
+expected_win_pct
+```
+
+::: {.hint exercise="pythagorean"}
+Calculate `runs_scored ** gamma` once in the numerator, and divide by the sum
+of the two powered run totals. Do not multiply the final answer by 100.
+:::
+
+::: {.solution exercise="pythagorean"}
+```python
+expected_win_pct = runs_scored ** gamma / (
+    runs_scored ** gamma + runs_allowed ** gamma
+)
+expected_win_pct
+```
+
+The estimate is about 0.537, or 53.7%. It describes the scoring record under
+this model. Using full-season runs to explain that same season's wins is not
+a preseason forecast.
+:::
+
+```{pyodide}
+#| exercise: pythagorean
+#| check: true
+from math import isclose
+expected = 700 ** 2 / (700 ** 2 + 650 ** 2)
+numeric = isinstance(result, (int, float)) and not isinstance(result, bool)
+correct = numeric and isclose(result, expected, rel_tol=1e-4)
+if correct:
+    message = "Correct: about 53.7%. More runs scored than allowed gives an estimate above 50%."
+elif numeric and result > 1:
+    message = "Return a proportion between 0 and 1, rather than a percentage or a run total."
+else:
+    message = "Check the exponent and the denominator: RS**gamma + RA**gamma. Return the calculated number on the last line."
+{"correct": correct, "message": message}
+```
+
+## 2. Separate a model discrepancy from a causal claim
+
+The club played 162 games and actually won 94. Compute **actual wins minus
+expected wins**, using the same model. Return the difference as a number;
+keep full precision until you display the result.
+
+```{pyodide}
+#| exercise: residual
+#| setup: true
+games = 162
+actual_wins = 94
+expected_win_pct = 700 ** 2 / (700 ** 2 + 650 ** 2)
+```
+
+```{pyodide}
+#| exercise: residual
+expected_wins = ______
+win_difference = ______
+win_difference
+```
+
+::: {.hint exercise="residual"}
+A probability times the number of games gives expected wins. Subtract that
+quantity from actual wins, not the other way around.
+:::
+
+::: {.solution exercise="residual"}
+```python
+expected_wins = games * expected_win_pct
+win_difference = actual_wins - expected_wins
+win_difference
+```
+
+The difference is approximately +7.01 wins. It is a discrepancy from a model,
+not proof of luck, coaching quality or repeatable clutch skill.
+:::
+
+```{pyodide}
+#| exercise: residual
+#| check: true
+from math import isclose
+expected = 94 - 162 * (700 ** 2 / (700 ** 2 + 650 ** 2))
+numeric = isinstance(result, (int, float)) and not isinstance(result, bool)
+correct = numeric and isclose(result, expected, abs_tol=0.02)
+if correct:
+    message = "Correct. The club won about seven more games than its scoring record predicts. That difference alone does not identify its cause."
+elif numeric and isclose(result, -expected, abs_tol=0.02):
+    message = "Your subtraction is reversed. The question asks for actual minus expected wins."
+else:
+    message = "Multiply the expected winning proportion by 162, then subtract expected wins from 94. Avoid rounding the probability first."
+{"correct": correct, "message": message}
+```
+
+::: {.callout-important}
+## Before making a recommendation
+
+Would you budget for another seven wins above the model next year? Name one
+additional source of evidence that could change your answer. Keep a model's
+residual separate from an explanation of what caused it.
+:::
+
+## 3. Keep postponed fixtures out of the past
+
+Now move from baseball to football forecasting. You are making a forecast at
+the end of **1 January 2025**. This small fixture list is hypothetical.
+The matchday-18 game was postponed until February; its matchday label does
+not make its result available in January.
+
+Return a **list of game IDs**, in the order supplied, whose results were
+available on or before the cutoff. ISO dates (`YYYY-MM-DD`) can be compared
+directly as strings here.
+
+```{pyodide}
+#| exercise: cutoff
+#| setup: true
+fixtures = [
+    {"game_id": "A", "matchday": 18, "date": "2024-12-28"},
+    {"game_id": "B", "matchday": 19, "date": "2025-01-01"},
+    {"game_id": "C", "matchday": 18, "date": "2025-02-12"},
+    {"game_id": "D", "matchday": 20, "date": "2025-01-04"},
+]
+cutoff = "2025-01-01"
+```
+
+```{pyodide}
+#| exercise: cutoff
+training_ids = [game["game_id"] for game in fixtures if ______]
+training_ids
+```
+
+::: {.hint exercise="cutoff"}
+Filter on `game["date"] <= cutoff`. A condition based only on `matchday`
+would include a result that had not happened yet.
+:::
+
+::: {.solution exercise="cutoff"}
+```python
+training_ids = [
+    game["game_id"] for game in fixtures if game["date"] <= cutoff
+]
+training_ids
+```
+
+Only A and B belong in training. A real pipeline should also check the time
+of the forecast and when the source published each result.
+:::
+
+```{pyodide}
+#| exercise: cutoff
+#| check: true
+correct = isinstance(result, list) and result == ["A", "B"]
+if correct:
+    message = "Correct: A and B were available. C was postponed and D was played after the forecast date."
+elif isinstance(result, list) and "C" in result:
+    message = "C is future information: it belongs to an earlier round but was not played until February. Filter by playing date."
+else:
+    message = "Return the game IDs as a list in their original order, including the cutoff date itself."
+{"correct": correct, "message": message}
+```
+
+## Your decision briefing
+
+Write three sentences in your own notes:
+
+1. What does the scoring model suggest?
+2. What does the seven-win difference fail to establish?
+3. Which check prevents a forecast from using future results?
+
+This is formative practice. Automatic feedback checks the numerical exercises;
+the decision briefing needs discussion and judgement.
+
+## Continue in the course
+
+Use `labs/lab01_moneyball.ipynb` for the complete real-data Moneyball analysis,
+and `labs/lab07_predicting_outcomes.ipynb` for the date-cutoff forecasting model.
+The tutorial deliberately keeps its datasets small; the full notebooks remain
+the place for data collection, model fitting and extended analysis.
