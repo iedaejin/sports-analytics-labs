@@ -26,6 +26,34 @@ subject-matter reference, but its R implementation is not a prerequisite.
 The numbering follows the intended teaching sequence. Missing numbers are
 planned labs, not missing files caused by installation.
 
+## Run in Google Colab
+
+This is a private repository. Sign in to Colab, then select **File → Open notebook
+→ GitHub → Include private repos** and authorize GitHub access for your course
+account. Use the links below after connecting your account.
+
+For labs with a **Colab only** setup cell, first download the course ZIP from
+GitHub using **Code → Download ZIP**. Run the setup cell and select that ZIP
+when prompted. The cell loads the data needed by the lab into the Colab runtime.
+Run the remaining cells in order. To save edits, use **File → Save a copy in Drive**.
+
+| Lab | Open in Colab |
+|---|---|
+| Lab 01 — Moneyball and the Pythagorean expectation | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab01_moneyball.ipynb) |
+| Lab 02 — Sports data: what it looks like and how to clean it | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab02_sports_data.ipynb) |
+| Lab 03 — Integrating event data and market values: Euro 2024 | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab03_integration.ipynb) |
+| Lab 04 — Home advantage and the COVID-19 ghost games | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab04_home_advantage.ipynb) |
+| Lab 05 — The three-point revolution: visualization and multivariate analysis | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab05_visualization.ipynb) |
+| Lab 06 — Machine learning in sports: expected goals and player roles | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab06_machine_learning.ipynb) |
+| Lab 07 — Predicting games and players | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab07_predicting_outcomes.ipynb) |
+| Lab 08 — Team dynamics and physical load | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab08_team_dynamics_load.ipynb) |
+| Lab 09 — Injury analytics with NFL injury reports | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab09_injury_nfl.ipynb) |
+| Lab 10 — Frontiers: expected threat and pitch control | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab10_frontiers.ipynb) |
+| Lab 11 — The business of sport: player prices, positional value and full stadiums | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab11_business.ipynb) |
+| Lab 12 — Tracking, wearables and AI | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab12_tracking_wearables_ai.ipynb) |
+| Lab 13 — Case study: Bayer Leverkusen 2023/24, "Neverkusen" no more | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab13_leverkusen.ipynb) |
+| Lab 14 — Case study II: fourth-down decisions in the NFL | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab14_fourth_down.ipynb) |
+
 ## Run in GitHub Codespaces
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/iedaejin/sports-analytics-labs?quickstart=1)
@@ -126,3 +154,20 @@ sports-analytics-labs/
 2. Add instructor versions or solution keys and student-release versions.
 3. Align slides and Blackboard release materials with the canonical course
    guide and assessment plan.
+
+## Classroom data snapshots
+
+`data/lab07_league_results.csv` contains complete 2024/25 domestic-league
+results for England, Spain, Italy, Germany and France (1,752 matches), retrieved
+on 20 October 2026 from the Transfermarkt datasets (dcaribou) public release:
+`https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/games.csv.gz`.
+Source: <https://github.com/dcaribou/transfermarkt-datasets>, CC0. Columns retain
+the source game ID, league, season, round, actual date, teams and goals.
+Lab 07 Section 3 and its instructor solution use this fixed local snapshot.
+The Premier League cutoff is 1 January 2025: 189 training games and 191 later
+games, including the postponed Everton–Liverpool fixture labelled round 15.
+This date split is independent of the fixture's round label.
+
+The Lab 09 Liverpool files are reduced teaching extracts from the public R
+package [injurytools](https://cran.r-project.org/package=injurytools). They use
+player codes and contain the fields needed for the survival exercise.
