@@ -37,6 +37,18 @@ GitHub using **Code → Download ZIP**. Run the setup cell and select that ZIP
 when prompted. The cell loads the data needed by the lab into the Colab runtime.
 Run the remaining cells in order. To save edits, use **File → Save a copy in Drive**.
 
+### If Colab says “Notebook not found”
+
+1. While signed in to GitHub with course repository access, download the ZIP
+   from **Code → Download ZIP** and extract it on your computer.
+2. In [Colab](https://colab.research.google.com/), choose **File → Upload
+   notebook** and select the `.ipynb` inside the extracted `labs/` folder.
+3. If the lab has a **Colab only** setup cell, give it the original ZIP when
+   prompted. Keep the ZIP for later labs.
+
+Uploading the notebook this way uses your GitHub access to download the files
+and does not require Colab to connect to GitHub.
+
 | Lab | Open in Colab |
 |---|---|
 | Lab 01 — Moneyball and the Pythagorean expectation | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab01_moneyball.ipynb) |
