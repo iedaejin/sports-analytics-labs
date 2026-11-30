@@ -1,8 +1,7 @@
 # MBDS Sports Analytics — Python Labs
 
 Hands-on materials for the MBDS Sports Analytics course. The labs use Python
-throughout. The BIP Advanced Sports Analytics course is a pedagogical and
-subject-matter reference, but its R implementation is not a prerequisite.
+throughout.
 
 ## Course sequence
 
