@@ -43,6 +43,7 @@ and does not require Colab to connect to GitHub.
 | Lab 12 — Tracking, wearables and AI | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab12_tracking_wearables_ai.ipynb) | [Notebook on GitHub](https://github.com/iedaejin/sports-analytics-labs/blob/main/labs/lab12_tracking_wearables_ai.ipynb) |
 | Lab 13 — Case study: Bayer Leverkusen 2023/24, "Neverkusen" no more | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab13_leverkusen.ipynb) | [Notebook on GitHub](https://github.com/iedaejin/sports-analytics-labs/blob/main/labs/lab13_leverkusen.ipynb) |
 | Lab 14 — Case study II: fourth-down decisions in the NFL | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab14_fourth_down.ipynb) | [Notebook on GitHub](https://github.com/iedaejin/sports-analytics-labs/blob/main/labs/lab14_fourth_down.ipynb) |
+| Extra — Chelsea Performance Insights Vizathon | [Open in Colab](https://colab.research.google.com/github/iedaejin/sports-analytics-labs/blob/main/labs/lab_chelsea_performance_vizathon.ipynb) | [Notebook on GitHub](https://github.com/iedaejin/sports-analytics-labs/blob/main/labs/lab_chelsea_performance_vizathon.ipynb) |
 
 ## Run in GitHub Codespaces
 
