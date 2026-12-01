@@ -3,28 +3,6 @@
 Hands-on materials for the MBDS Sports Analytics course. The labs use Python
 throughout.
 
-## Course sequence
-
-| Lab | Topic | Status |
-|---:|---|---|
-| 01 | Moneyball and Pythagorean expectation | Ready |
-| 02 | Sports data: results, events, tracking and cleaning | Ready |
-| 03 | Data wrangling and integration | Ready |
-| 04 | Home advantage and COVID-19 ghost games | Ready |
-| 05 | Visualization and the three-point revolution | Ready |
-| 06 | Machine learning: expected goals and player roles | Ready |
-| 07 | Predicting games and player performance | Ready |
-| 08 | Team dynamics, passing networks and physical load | Ready |
-| 09 | Injury and workload analytics | Ready; adapted from BIP concepts to Python |
-| 10 | Frontiers: expected threat and pitch control | Ready |
-| 11 | The business of sport | Ready |
-| 12 | Broadcast tracking with SkillCorner data | Ready |
-| 13 | Case study: Bayer Leverkusen 2023/24 | Ready |
-| 14 | Decision analytics: NFL fourth-down choices | Ready |
-
-The numbering follows the intended teaching sequence. Missing numbers are
-planned labs, not missing files caused by installation.
-
 ## Run in Google Colab
 
 This is a private repository. Sign in to Colab, then select **File → Open notebook
