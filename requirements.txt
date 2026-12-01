@@ -22,4 +22,5 @@ networkx>=3.2
 statsbombpy>=1.13
 nflreadpy>=0.1
 requests>=2.31
+rapidfuzz>=3.0
 
