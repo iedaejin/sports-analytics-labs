@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Weight | 8% of the final grade (individual work totals 25%: IA1 8%, IA2 9%, IA3 8%) |
+| Weight | 10% of the final grade (individual work totals 30%: scouting 10%, league simulation 10%, open project 10%) |
 | Mode | Individual |
 | Covers | Sessions 2–5: data collection, wrangling and integration, exploratory analysis, visualization (Labs 02–05) |
 | Due | After Session 5. The exact deadline is on the course page |

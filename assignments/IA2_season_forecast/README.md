@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Weight | 9% of the final grade (individual work totals 25%: IA1 8%, IA2 9%, IA3 8%) |
+| Weight | 10% of the final grade (individual work totals 30%: scouting 10%, league simulation 10%, open project 10%) |
 | Mode | Individual |
 | Covers | Sessions 6–8: machine learning, outcome prediction, forecast evaluation (Labs 06–08) |
 | Due | After Session 8. The exact deadline is on the course page |
