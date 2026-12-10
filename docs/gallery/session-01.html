@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Analytics · Session 01 Gallery</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#0a1930;background:#f4f4f4}
+main{max-width:64rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:4px solid #47bfff;padding-bottom:1rem}
+h1,h2{color:#000066;line-height:1.2} a{color:#000066}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:1rem}
+section{margin:1.5rem 0;background:white;border:1px solid #bfc1c3;padding:clamp(1rem,3vw,2rem)}
+.controls,.shots{display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:end}
+label{display:grid;gap:.2rem;font-size:.95rem} input{width:7rem}
+button,input{font:inherit;border:1px solid #686d76;padding:.35rem .55rem;border-radius:.2rem}
+button{color:#000066;background:#f2faff;cursor:pointer} :focus-visible{outline:3px solid #0032a0;outline-offset:3px}
+output{display:block;font-weight:650;margin:.9rem 0}
+svg{display:block;width:100%;height:auto;max-height:24rem}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:.3rem .55rem;text-align:right;border:1px solid #bfc1c3}
+.matrix{overflow:auto} .legend{font-size:.9rem}
+</style>
+</head>
+<body><main>
+<header>
+<p>IE University · Master in Business Analytics &amp; Data Science</p>
+<h1>Sports Analytics · Session 01 Gallery</h1>
+<p>How can we distinguish good sporting outcomes from good underlying performance?</p>
+<nav aria-label="Demonstrations"><a href="#a">Expected wins</a><a href="#b">Exponent</a><a href="#c">Season uncertainty</a><a href="#d">Regression to the mean</a><a href="#e">Expected goals</a><a href="#f">Football scorelines</a><a href="./">Sessions 02–15 exercises</a></nav>
+</header>
+<section id="a"><h2>A · Pythagorean expectation</h2><p>Change a team’s scoring totals or observed wins. What changes the baseline, and what changes the residual?</p></section>
+<section id="b"><h2>B · The effect of the exponent</h2><p>All curves meet at a 1:1 scoring ratio. Compare your exponent with the Lab 01 MLB and NFL values.</p></section>
+<section id="c"><h2>C · Binomial season simulator</h2><p>Each game has two outcomes, a fixed win probability, and an independent result. The Seattle preset uses a fitted scoring baseline for illustration.</p></section>
+<section id="d"><h2>D · Regression to the mean</h2><p>Each team has a fixed latent ability and correlated season noise. Select the best observed teams in season one and compare their group means. Noise correlation and shared ability both contribute to outcome correlation.</p></section>
+<section id="e"><h2>E · Expected goals</h2><p>Click the pitch or use the coordinate fields to add a shot. The probabilities are hypothetical. The total-goals distribution and chance of at least one goal assume independent shot outcomes.</p></section>
+<section id="f"><h2>F · Poisson football scorelines</h2><p>Goal rates are per match and the two counts are independent. Forest and Bournemouth’s preset uses known season totals, so it is a retrospective baseline.</p></section>
+<noscript><p>Enable JavaScript to run the interactive demonstrations.</p></noscript>
+</main><script>
+"use strict";
+const teal = "#007770", ink = "#0a1930", slate = "#516986", gold = "#9a5900";
+const pct = p => (100*p).toFixed(2)+"%";
+const decimal = x => x.toFixed(2);
+const winRate = (ratio,gamma) => 1/(1+Math.pow(ratio,-gamma));
+const W = 720, H = 260;
+const range = n => Array.from({length:n},(_,i)=>i);
+const sum = a => a.reduce((acc,x)=>acc+x,0);
+const mean = a => sum(a)/a.length;
+const clamp = (x,lo,hi) => Math.min(hi,Math.max(lo,x));
+
+function mount(id, fields, render, preset) {
+  const section = document.getElementById(id);
+  const controls = document.createElement("div");
+  controls.className = "controls";
+  const inputs = fields.map(([name,value,min,max,step])=>{
+    const label=document.createElement("label");
+    label.append(name);
+    const input=document.createElement("input");
+    Object.assign(input,{type:"number",value,min,max,step});
+    label.append(input);
+    controls.append(label);
+    return input;
+  });
+  const result=document.createElement("output");
+  const graphic=document.createElement("div");
+  const update=()=>{
+    if(inputs.some(input=>input.value==="")) return;
+    const values=inputs.map(input=>clamp(input.valueAsNumber,Number(input.min),Number(input.max)));
+    const [message,draw]=render(...values);
+    result.textContent=message;
+    graphic.innerHTML=draw;
+  };
+  if(preset){
+    const button=document.createElement("button");
+    button.type="button";
+    button.textContent=preset;
+    button.onclick=()=>{inputs.forEach((input,i)=>input.value=fields[i][1]); update();};
+    controls.append(button);
+  }
+  controls.addEventListener("input", update);
+  section.append(controls,result,graphic);
+  update();
+}
+
+function svg(label,body,viewBox="0 0 720 260"){
+  return '<svg viewBox="'+viewBox+'" role="img" aria-label="'+label+'">'+body+'</svg>';
+}
+function text(x,y,value,anchor="middle"){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+ink+'" font-size="13">'+value+'</text>';
+}
+function rect(x,y,w,h,fill){
+  return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>';
+}
+function dot(x,y,r,fill,opacity=1){
+  return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" opacity="'+opacity+'"/>';
+}
+function line(x1,y1,x2,y2,stroke=slate,dash=""){
+  return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" stroke-dasharray="'+dash+'"/>';
+}
+function chart(label,xMin,xMax,yMin,yMax,xLabel,yLabel,draw){
+  const left=65,right=W-22,top=28,bottom=H-46;
+  const x=v=>left+(right-left)*(v-xMin)/(xMax-xMin);
+  const y=v=>bottom-(bottom-top)*(v-yMin)/(yMax-yMin);
+  let axes=line(left,top,left,bottom)+line(left,bottom,right,bottom);
+  for(const i of range(5)){
+    const xx=xMin+(xMax-xMin)*i/4, yy=yMin+(yMax-yMin)*i/4;
+    axes+=text(x(xx),bottom+18,Number(xx.toPrecision(3)))+text(left-8,y(yy)+4,Number(yy.toPrecision(3)),"end");
+    if(i) axes+=line(left,y(yy),right,y(yy),"#d9e2ec","3 3");
+  }
+  return svg(label,axes+text((left+right)/2,H-7,xLabel)+text(left,17,yLabel,"start")+draw(x,y));
+}
+function curves(ratio,exponent,refs=false){
+  const min=.1,max=Math.max(2,ratio*1.08);
+  return chart("Expected win probability by scoring ratio",min,max,0,1,"Scoring ratio","Expected win probability",(x,y)=>{
+    let content=line(x(1),y(0),x(1),y(1),slate,"4 3");
+    const specs=refs?[[1.81,slate,"5 3"],[2.73,gold,"2 3"],[exponent,teal,""]]:[[exponent,teal,""]];
+    for(const [g,color,dash] of specs){
+      const points=range(151).map(i=>{const r=min+(max-min)*i/150;return x(r)+","+y(winRate(r,g));}).join(" ");
+      content+='<polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="2.5" stroke-dasharray="'+dash+'"/>';
+    }
+    return content+dot(x(1),y(.5),4,ink)+dot(x(ratio),y(winRate(ratio,exponent)),5,teal);
+  });
+}
+mount("a",[["Runs scored",697,1,2000,1],["Runs allowed",748,1,2000,1],["Games",162,1,300,1],["Gamma",1.81,.1,6,.01],["Observed wins",90,0,300,1]],
+  (rs,ra,games,gamma,w)=>{
+    const ratio=rs/ra,p=winRate(ratio,gamma),actual=Math.min(w,games);
+    const bars=svg("Observed and expected wins",text(115,28,"Observed","end")+rect(130,12,550*actual/games,22,slate)
+      +text(115,64,"Expected","end")+rect(130,48,550*p,22,teal),"0 0 720 78");
+    return [pct(p)+" expected win rate · "+decimal(games*p)+" expected wins · "+decimal(actual-games*p)+" residual · "+actual+" observed"+(w>games?" (capped at games played)":""),
+      bars+curves(ratio,gamma)];
+  },"Seattle 2021");
+mount("b",[["Gamma",2,.1,6,.01],["Scoring ratio",1.2,.1,4,.01]],(g,r)=>[
+  pct(winRate(r,g))+" selected curve · "+pct(winRate(r,1.81))+" MLB reference · "+pct(winRate(r,2.73))+" NFL reference",
+  curves(r,g,true)+'<p class="legend">Solid teal: selected · dashed blue: MLB (1.81) · dotted ochre: NFL (2.73)</p>']);
+
+function randomGenerator(){
+  let state=42;
+  return ()=>{state=(1664525*state+1013904223)>>>0;return (state+.5)/4294967296;};
+}
+function distributionChart(theory,counts,highlight=()=>teal,markers=[]){
+  const max=Math.max(...theory,...counts)*1.12 || 1;
+  return chart("Theoretical and simulated distributions",-.5,theory.length-.5,0,max,"Total","Probability",(x,y)=>{
+    const width=x(1)-x(0);
+    const bars=counts.map((p,i)=>rect(x(i)-width*.35,y(p),width*.7,y(0)-y(p),"#b9ccd7")).join("");
+    const points=theory.map((p,i)=>x(i)+","+y(p)).join(" ");
+    const dots=theory.map((p,i)=>p>max*.01?dot(x(i),y(p),2.6,highlight(i)):"").join("");
+    const rules=markers.map(([at,color])=>line(x(at),y(0),x(at),y(max),color,"4 3")).join("");
+    return bars+rules+'<polyline points="'+points+'" fill="none" stroke="'+ink+'"/>'+dots;
+  });
+}
+function binomial(n,p){
+  let probabilities=[1];
+  for(let i=0;i<n;i++){
+    const next=Array(i+2).fill(0);
+    probabilities.forEach((v,k)=>{next[k]+=v*(1-p); next[k+1]+=v*p;});
+    probabilities=next;
+  }
+  return probabilities;
+}
+function quantile(probabilities,target){
+  let cdf=0;
+  return probabilities.findIndex(p=>(cdf+=p)>=target);
+}
+function simulate(probabilities,count){
+  const random=randomGenerator(), buckets=probabilities.map(()=>0);
+  for(let i=0;i<count;i++) buckets[Math.max(0,quantile(probabilities,random()))]++;
+  return buckets.map(n=>n/count);
+}
+mount("c",[["Games",162,1,300,1],["Win probability",75.83/162,0,1,"any"],["Observed wins",90,0,300,1],["Simulated seasons",3000,10,12000,1]],(games,p,w,sim)=>{
+  const n=Math.round(games),obs=Math.min(Math.round(w),n),dist=binomial(n,p);
+  const lo=quantile(dist,.025),hi=quantile(dist,.975);
+  return ["Mean "+decimal(n*p)+" · SD "+decimal(Math.sqrt(n*p*(1-p)))+" · central 95% quantiles "+lo+"–"+hi+" · P(W ≥ "+obs+") "+pct(sum(dist.slice(obs)))+" · P(W ≤ "+obs+") "+pct(sum(dist.slice(0,obs+1))),
+    distributionChart(dist,simulate(dist,Math.round(sim)),i=>i>=obs?gold:i>=lo&&i<=hi?teal:slate,[[n*p,teal],[obs,gold]])+'<p class="legend">Line: theory · bars: simulation · dashed teal: mean · dashed ochre: observed</p>'];
+},"Seattle 2021");
+
+mount("d",[["Teams",350,20,1500,1],["Between-team SD",1,0,10,.1],["Within-team SD",2,0,10,.1],["Noise correlation",0,-1,1,.05],["Select top (%)",10,1,100,1]],(n,between,within,rho,selected)=>{
+  const random=randomGenerator();
+  const normal=()=>Math.sqrt(-2*Math.log(random()))*Math.cos(2*Math.PI*random());
+  const pairs=range(Math.round(n)).map(()=>{
+    const ability=between*normal(),noise=normal();
+    return [ability+within*noise,ability+within*(rho*noise+Math.sqrt(1-rho*rho)*normal())];
+  }).sort((a,b)=>b[0]-a[0]);
+  const keep=Math.max(1,Math.ceil(pairs.length*selected/100)),subset=pairs.slice(0,keep);
+  const a=mean(subset.map(p=>p[0])),b=mean(subset.map(p=>p[1]));
+  const bound=Math.max(1,...pairs.flat().map(Math.abs))*1.07;
+  const correlation=between*between+within*within ? (between*between+rho*within*within)/(between*between+within*within):null;
+  return [keep+" selected teams · season 1 mean "+decimal(a)+" · season 2 mean "+decimal(b)+(correlation===null?"":" · model outcome correlation "+decimal(correlation)),
+    chart("Consecutive seasons with selected teams highlighted", -bound,bound,-bound,bound,"Season 1 performance","Season 2 performance",(x,y)=>
+      line(x(-bound),y(-bound),x(bound),y(bound),slate,"4 3")+pairs.map(([v,w],i)=>dot(x(v),y(w),i<keep?3.5:2.4,i<keep?teal:slate,i<keep?.9:.25)).join("")+dot(x(a),y(b),6,gold))+'<p class="legend">Teal: selected teams · ochre: their group mean · diagonal: equal performance</p>'];
+});
+
+const xg=document.getElementById("e");
+const initialShots=[[72,54,.03],[85,46,.12],[100,36,.55],[78,18,.06],[94,24,.24]];
+let shots=initialShots.map(s=>s.slice());
+const addControls=document.createElement("div"); addControls.className="controls";
+const xy=["From left (m)","From top (m)"].map((name,i)=>{
+  const label=document.createElement("label");label.textContent=name;
+  const input=document.createElement("input");
+  Object.assign(input,{type:"number",min:0,max:i?68:105,step:.5,value:i?34:90});
+  label.append(input);addControls.append(label);return input;
+});
+function button(parent,label,action){
+  const item=document.createElement("button");
+  item.type="button";item.textContent=label;item.onclick=action;parent.append(item);
+}
+button(addControls,"Add shot",()=>{
+  if(shots.length>=30||xy.some(input=>!input.validity.valid||input.value===""))return;
+  shots.push([xy[0].valueAsNumber,xy[1].valueAsNumber,.10]);renderShots();
+});
+button(addControls,"Reset five shots",()=>{shots=initialShots.map(s=>s.slice());renderShots();});
+const pitch=document.createElement("div"), shotControls=document.createElement("div");
+shotControls.className="shots";
+const shotOutput=document.createElement("output"), shotDist=document.createElement("div");
+xg.append(addControls,pitch,shotControls,shotOutput,shotDist);
+function renderShots(rebuild=true){
+  let artwork=rect(0,0,105,68,"#e6f3ef")+'<g stroke="'+teal+'" stroke-width=".28" fill="none"><rect x=".15" y=".15" width="104.7" height="67.7"/><path d="M52.5 0v68 M0 13.84h16.5v40.32H0 M105 13.84H88.5v40.32H105 M0 24.84h5.5v18.32H0 M105 24.84H99.5v18.32H105 M16.5 26.69a9.15 9.15 0 0 1 0 14.62 M88.5 26.69a9.15 9.15 0 0 0 0 14.62"/><circle cx="52.5" cy="34" r="9.15"/></g>';
+  shots.forEach(([x,y,p],i)=>{
+    artwork+=dot(x,y,Math.max(.45,Math.sqrt(p)*3.1),teal);
+    const tx=clamp(x-2,4,99),ty=clamp(y-3,3,65);
+    artwork+='<text x="'+tx+'" y="'+ty+'" font-size="2.2" fill="'+ink+'" paint-order="stroke" stroke="#e6f3ef" stroke-width=".6">'+(i+1)+'</text>';
+  });
+  pitch.innerHTML=svg("A 105 by 68 metre football pitch with numbered hypothetical shots",artwork,"0 0 105 68");
+  const field=pitch.querySelector("svg");
+  field.addEventListener("click",event=>{
+    if(shots.length>=30)return;
+    const point=new DOMPoint(event.clientX,event.clientY).matrixTransform(field.getScreenCTM().inverse());
+    if(point.x<0||point.x>105||point.y<0||point.y>68)return;
+    shots.push([point.x,point.y,.10]);renderShots();
+  });
+  if(rebuild){
+    shotControls.replaceChildren();
+    shots.forEach(([x,y,p],i)=>{
+      const label=document.createElement("label");label.textContent="Shot "+(i+1)+" probability";
+      const input=document.createElement("input");
+      Object.assign(input,{type:"number",min:0,max:1,step:.01,value:p});
+      input.oninput=()=>{if(input.value!==""){shots[i][2]=clamp(input.valueAsNumber,0,1);renderShots(false);}};
+      label.append(input);shotControls.append(label);
+      button(shotControls,"Remove "+(i+1),()=>{shots.splice(i,1);renderShots();});
+    });
+  }
+  let dist=[1];
+  for(const [,,p] of shots){
+    const next=Array(dist.length+1).fill(0);
+    dist.forEach((v,i)=>{next[i]+=v*(1-p);next[i+1]+=v*p;});dist=next;
+  }
+  shotOutput.textContent=decimal(sum(shots.map(s=>s[2])))+" xG (expected goals) · "+pct(1-dist[0])+" chance of at least one goal under independence";
+  shotDist.innerHTML=distributionChart(dist,dist.map(()=>0));
+}
+renderShots();
+
+function poisson(rate){
+  const p=[Math.exp(-rate)];
+  for(let i=1;i<=70;i++)p.push(p[i-1]*rate/i);
+  return p;
+}
+mount("f",[["Expected goals for",58/38,0,10,"any"],["Expected goals against",46/38,0,10,"any"],["Matches",38,1,80,1]],(gf,ga,games)=>{
+  const a=poisson(gf),b=poisson(ga);
+  let win=0,draw=0,loss=0;
+  a.forEach((p,i)=>b.forEach((q,j)=>{if(i>j)win+=p*q;else if(i===j)draw+=p*q;else loss+=p*q;}));
+  const n=Math.round(games),pts=3*win+draw,random=randomGenerator();
+  const counts=Array(n*3+1).fill(0);
+  for(let sim=0;sim<3000;sim++){
+    let total=0;
+    for(let i=0;i<n;i++){const u=random();total+=u<win?3:u<win+draw?1:0;}
+    counts[total]++;
+  }
+  const peak=Math.max(...a)*Math.max(...b);
+  const header=range(7).map(j=>'<th scope="col">'+j+'</th>').join("");
+  const rows=range(7).map(i=>'<tr><th scope="row">'+i+'</th>'+range(7).map(j=>{
+    const color=i>j?"0,119,112":i===j?"81,105,134":"154,89,0";
+    const background="rgba("+color+","+(0.10+0.32*a[i]*b[j]/peak)+")";
+    return '<td style="background:'+background+'">'+pct(a[i]*b[j])+'</td>';
+  }).join("")+'</tr>').join("");
+  return ["Win "+pct(win)+" · draw "+pct(draw)+" · loss "+pct(loss)+" · "+decimal(pts)+" points per match · "+decimal(n*pts)+" expected season points",
+    '<div class="matrix"><table><caption>Scoreline probabilities. Rows: goals for. Columns: goals against.</caption><thead><tr><th scope="col">For / against</th>'+header+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<p class="legend">Teal: win · blue: draw · ochre: loss. Outcome totals include scorelines outside this grid.</p>'+
+    chart("Distribution of points from 3000 simulated seasons",-.5,n*3+.5,0,Math.max(...counts)/3000*1.12,"Season points","Simulated probability",(x,y)=>
+      counts.map((c,i)=>rect(x(i)-.4*(x(1)-x(0)),y(c/3000),.8*(x(1)-x(0)),y(0)-y(c/3000),teal)).join("")+line(x(n*pts),y(0),x(n*pts),y(Math.max(...counts)/3000),ink,"4 3"))];
+},"Forest / Bournemouth 2024/25");
+</script></body></html>
