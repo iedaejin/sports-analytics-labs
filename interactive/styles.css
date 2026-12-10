@@ -1,6 +1,0 @@
-:root { --bs-primary: #123047; --bs-link-color: #126b79; }
-body { color: #203443; background: #fcfbf8; }
-h1, h2, h3 { color: #123047; }
-.quarto-title-block { border-bottom: 4px solid #d98c3f; padding-bottom: 1rem; }
-.callout { background: white; }
-.cell { margin-block: 1.4rem; }

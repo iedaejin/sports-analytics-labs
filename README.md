@@ -60,43 +60,6 @@ Prefer JupyterLab? In the Codespace terminal run
 Codespaces stop after 30 minutes of inactivity; your files are kept until the
 codespace is deleted. Push your work (or download it) before deleting it.
 
-## Interactive Python tutorial (Quarto Live)
-
-[Open the tutorial in Codespaces](https://codespaces.new/iedaejin/sports-analytics-labs?quickstart=1)
-
-The repository is public, so students do not need to be granted access to read
-it. Creating a Codespace requires signing in to GitHub. Choose **main** and wait
-for the environment to build. Quarto installs automatically, and the tutorial
-starts on port **4200**.
-Open **Sports Analytics tutorial** from the **Ports** tab if it does not open in
-a browser automatically. Existing Codespaces need **Codespaces: Rebuild Container**
-once to install the updated tools and startup configuration.
-
-The tutorial contains ten seeded Moneyball and forecasting exercises with hints,
-worked solutions and immediate feedback. Enter an assigned seed from 1 to 10,000,
-replace the blanks in the browser's code editor and click **Run Code**. The first
-browser Python runtime download requires internet access.
-
-Use the form at the end to download the seed, exercise data, answers and feedback
-as a text file. The tutorial does not collect submissions or record grades.
-Stop the Codespace when finished; usage counts against the account or organisation
-paying for it.
-
-If the preview stops, run this in the Codespace terminal:
-
-```bash
-quarto preview interactive --host 0.0.0.0 --port 4200 --no-browser
-```
-
-To edit the tutorial, open `interactive/index.qmd`. To check and build it:
-
-```bash
-python3 interactive/check_exercises.py
-quarto render interactive
-```
-
-Jupyter remains available on port 8888 for the full lab notebooks.
-
 ## Local setup
 
 From this directory, create an isolated environment and install the lab
@@ -244,17 +207,3 @@ This date split is independent of the fixture's round label.
 The Lab 09 Liverpool files are reduced teaching extracts from the public R
 package [injurytools](https://cran.r-project.org/package=injurytools). They use
 player codes and contain the fields needed for the survival exercise.
-
-## Interactive tutorial pilot
-
-`interactive/index.qmd` is a Quarto Live tutorial with three browser-based
-Python exercises, progressive hints, worked solutions and tailored feedback.
-It introduces Pythagorean expectation, interpretation of residuals, and the
-playing-date cutoff. The examples are explicitly hypothetical; the full labs
-remain the real-data reference. The pilot is formative practice, with no grade
-collection or persistent progress storage. Its initial Python runtime download
-requires an internet connection.
-
-From `interactive/`, run `quarto preview` to view it locally or `quarto render`
-to build `_site/` for a static host. Quarto Live is vendored in `_extensions/`;
-students only need a browser. No site has been published by these commands.
