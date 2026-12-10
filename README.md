@@ -72,14 +72,13 @@ Open **Sports Analytics tutorial** from the **Ports** tab if it does not open in
 a browser automatically. Existing Codespaces need **Codespaces: Rebuild Container**
 once to install the updated tools and startup configuration.
 
-The tutorial contains three Moneyball/forecasting Python exercises with hints,
-worked solutions and immediate feedback. Replace the blanks in the browser's
-code editor and click **Run Code**. The examples are hypothetical teaching data.
-No Python or Quarto installation is needed on the student's computer. The first
+The tutorial contains ten seeded Moneyball and forecasting exercises with hints,
+worked solutions and immediate feedback. Enter an assigned seed from 1 to 10,000,
+replace the blanks in the browser's code editor and click **Run Code**. The first
 browser Python runtime download requires internet access.
 
-This is formative practice: browser answers are not collected or saved as grades.
-Copy answers you want to keep into a Python file and download or commit it.
+Use the form at the end to download the seed, exercise data, answers and feedback
+as a text file. The tutorial does not collect submissions or record grades.
 Stop the Codespace when finished; usage counts against the account or organisation
 paying for it.
 
@@ -169,13 +168,35 @@ cells before class rather than skipping definitions during class.
 Within each core: spend about 10 minutes framing and checking data, 25 minutes
 on the guided calculation, and 15 minutes interpreting and answering one
 stakeholder question. Do the remaining "Your turn" tasks after class as practice.
-Lab exercises form part of the 15% participation component; they are not new
-assignment weights. Individual work is IA1 8%, IA2 9%, IA3 8%; see the root
-`ASSESSMENT_PLAN_2026.md` for the complete 100% assessment scheme.
+Lab exercises count towards participation; they are not separate assignments.
 
-Before IA3, complete the [15-minute NFL contracts practice](labs/lab11-contracts-ia3-practice.md).
-It rehearses the player-ID join, decision-date cutoff and cap-share calculation
-that students need from Lab 11.
+## Assessment
+
+The final grade follows the official syllabus categories. Full rules and
+rubrics are in the root `ASSESSMENT_PLAN_2026.md`.
+
+| Component | Syllabus category | Weight | What we assess |
+|---|---|---:|---|
+| Individual work | Individual work | 30% | Scouting (10%), league simulation (10%) and an open project (10%): a dashboard, a simulation or a data analysis |
+| Individual mini-seminar | Individual presentation | 10% | Explain your open-project result and defend one assumption (5 min + 2 min Q&A) |
+| Team datathon submission | Group work | 20% | Validated, reproducible predictions for J1 League, NFL and NBA, with a recommended action for each round |
+| Team datathon defence | Group presentation | 20% | All three team members defend evidence and assumptions (10 min + 5 min Q&A) |
+| Participation | Class participation | 20% | Labs and cases (10%), individual peer review (5%) and team peer review (5%) |
+
+Labs that prepare each assessed task:
+
+| Assessed task | Most useful labs |
+|---|---|
+| Scouting | 03 (joining event data and market values), 06 (xG and player roles), 11 (player prices) |
+| League simulation | 07 (Poisson team strength, Elo and probability scores) |
+| Open project | Any lab; 05 (visualization) for dashboards, 07 for simulations |
+| Datathon: J1 League | 07 (football match prediction and date cutoffs) |
+| Datathon: NFL | 07 (point spreads and moneylines), 14 (fourth-down decisions) |
+| Datathon: NBA | 05 (shot data), 07 (regression to the mean and shrinkage) |
+
+The [15-minute NFL contracts practice](labs/lab11-contracts-ia3-practice.md) is
+optional. It rehearses the player-ID join, decision-date cutoff and cap-share
+calculation from Lab 11.
 
 ## Classroom alternatives without internet
 
@@ -187,7 +208,7 @@ live downloads are unavailable:
 | 06 | Ships with the lab: `data/lab06_shots.parquet` and `data/lab06_player_profiles.csv` | Run Lab 06 on the supplied data. Read the held-out reliability plot. |
 | 07 | `data/lab07_league_results.csv` | Run setup and the local Poisson route below. Explain the date cutoff and compare expected with actual points. |
 | 08 | `data/lab08_euro2024_team_match.csv` | Compute team-level PPDA from summed opponent passes and defensive actions. Compare with possession on the same table. |
-| 11 | [NFL contracts mini-lab](labs/lab11-contracts-ia3-practice.md) | Join by player ID and build a shortlist under a cap-share budget as preparation for IA3. |
+| 11 | [NFL contracts mini-lab](labs/lab11-contracts-ia3-practice.md) | Join by player ID and build a shortlist under a cap-share budget. |
 | 14 | `data/lab14_fourth_downs.csv.gz` | Keep plays coded run, pass, field goal or punt. Compare the share coded run or pass by yards to go. Run the full decision model once play-by-play access is available. |
 
 For the Lab 07 local route, run setup, then the cells starting with
@@ -198,7 +219,8 @@ international results download.
 
 ## Release checks
 
-Before each delivery, verify the published deadlines and presentation roster,
+Before each delivery, verify the published deadlines, the mini-seminar schedule and the datathon
+teams,
 prepare the external inputs, run the selected core route in the teaching
 environment, and retain its data dates and package versions. The compact files
 in `data/` resolve from either the repository root or the `labs/` directory.
