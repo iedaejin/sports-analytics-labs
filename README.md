@@ -168,6 +168,8 @@ live downloads are unavailable:
 
 | Session | Local input | In-class task |
 |---|---|---|
+| 03 | Ships with the lab: `data/lab03_tm_players.csv.gz` and `data/lab03_tm_valuations.csv.gz` | Sections 4–6 (Transfermarkt matching and valuations) run on the supplied files. Sections 1–3 still download the StatsBomb events. |
+| 04 | Ships with the lab: `data/lab04_big5_games.csv.gz` | Run the whole lab on the supplied file. |
 | 06 | Ships with the lab: `data/lab06_shots.parquet` and `data/lab06_player_profiles.csv` | Run Lab 06 on the supplied data. Read the held-out reliability plot. |
 | 07 | `data/lab07_league_results.csv` | Run setup and the local Poisson route below. Explain the date cutoff and compare expected with actual points. |
 | 08 | `data/lab08_euro2024_team_match.csv` | Compute team-level PPDA from summed opponent passes and defensive actions. Compare with possession on the same table. |
@@ -203,6 +205,14 @@ Lab 07 Section 3 and its instructor solution use this fixed local snapshot.
 The Premier League cutoff is 1 January 2025: 189 training games and 191 later
 games, including the postponed Everton–Liverpool fixture labelled round 15.
 This date split is independent of the fixture's round label.
+
+`data/lab04_big5_games.csv.gz` (25,241 big-5 league matches, 2012/13 to
+2025/26) and `data/lab03_tm_players.csv.gz` / `data/lab03_tm_valuations.csv.gz`
+(all players with the columns Lab 03 uses; valuations of players from the 24
+Euro 2024 nations) were retrieved on 10 December 2026 from the same
+Transfermarkt release with `prep/lab04_big5_games.py` and
+`prep/lab03_transfermarkt_euro2024.py`. Labs 03 and 04 give the same results on
+these files as on the full release. Rerun the scripts to refresh them.
 
 The Lab 09 Liverpool files are reduced teaching extracts from the public R
 package [injurytools](https://cran.r-project.org/package=injurytools). They use
